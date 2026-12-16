@@ -1,0 +1,18 @@
+[project]
+name = "zarr-virtual"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "arraylake>=1.12.0",
+    "arro3-core>=0.9.1",
+    "coiled>=1.135.7",
+    "dask[distributed]>=2026.11.0",
+    "icechunk>=2.4.2",
+    "numpy>=2.5.5",
+    "obspec-utils>=0.9.0",
+    "obstore>=0.12.1",
+    "pandas>=3.1.2",
+    "virtualizarr[icechunk]>=2.8.0",
+    "xarray>=2026.12.0",
+    "zarr>=3.4.2",
+]
